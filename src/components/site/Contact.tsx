@@ -17,8 +17,13 @@ export default function Contact() {
   useEffect(() => {
     function onPrefill(e: Event) {
       const lead = (e as CustomEvent).detail as {
-        name?: string; email?: string; company?: string;
-        projectType?: string; timeline?: string; budget?: string; summary?: string;
+        name?: string;
+        email?: string;
+        company?: string;
+        projectType?: string;
+        timeline?: string;
+        budget?: string;
+        summary?: string;
       };
       const parts = [
         lead.summary,
@@ -57,7 +62,9 @@ export default function Contact() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid lg:grid-cols-2 gap-12">
           <div>
-            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">Contact</div>
+            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">
+              Contact
+            </div>
             <h2 className="mt-4 text-4xl md:text-6xl font-semibold tracking-tighter text-gradient">
               Let's design your AI system.
             </h2>
@@ -67,8 +74,16 @@ export default function Contact() {
 
             <div className="mt-10 space-y-3">
               {[
-                { icon: Mail, label: "n.ruthvik@outlook.com", href: "mailto:n.ruthvik@outlook.com" },
-                { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/ruthvik-n-03251466/" },
+                {
+                  icon: Mail,
+                  label: "n.ruthvik@outlook.com",
+                  href: "mailto:n.ruthvik@outlook.com",
+                },
+                {
+                  icon: Linkedin,
+                  label: "LinkedIn",
+                  href: "https://www.linkedin.com/in/ruthvik-n-03251466/",
+                },
                 { icon: Twitter, label: "@ruthvik", href: "#" },
                 { icon: Calendar, label: "Book on Calendly", href: "#" },
               ].map((c) => (
@@ -107,7 +122,9 @@ export default function Contact() {
             className="glass-strong rounded-3xl p-8 shadow-float space-y-4"
           >
             <div>
-              <label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Name</label>
+              <label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                Name
+              </label>
               <input
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -117,7 +134,9 @@ export default function Contact() {
               />
             </div>
             <div>
-              <label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Email</label>
+              <label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                Email
+              </label>
               <input
                 type="email"
                 value={form.email}
@@ -128,7 +147,9 @@ export default function Contact() {
               />
             </div>
             <div>
-              <label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Project</label>
+              <label className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                Project
+              </label>
               <textarea
                 value={form.message}
                 onChange={(e) => setForm({ ...form, message: e.target.value })}

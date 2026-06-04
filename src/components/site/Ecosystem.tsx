@@ -2,9 +2,18 @@ import { motion } from "framer-motion";
 import eco from "@/assets/ecosystem.jpg";
 
 const nodes = [
-  "LLMs", "Vector DBs", "Agents", "Orchestrators",
-  "Pipelines", "Dashboards", "Webhooks", "APIs",
-  "Embeddings", "Memory", "Eval", "Observability",
+  "LLMs",
+  "Vector DBs",
+  "Agents",
+  "Orchestrators",
+  "Pipelines",
+  "Dashboards",
+  "Webhooks",
+  "APIs",
+  "Embeddings",
+  "Memory",
+  "Eval",
+  "Observability",
 ];
 
 export default function Ecosystem() {
@@ -18,13 +27,15 @@ export default function Ecosystem() {
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">AI Ecosystem</div>
+            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">
+              AI Ecosystem
+            </div>
             <h2 className="mt-4 text-4xl md:text-6xl font-semibold tracking-tighter text-gradient">
               An operating system for intelligence.
             </h2>
             <p className="mt-6 text-lg text-muted-foreground">
-              Autonomous agents, orchestrated workflows, LLM integrations, observability,
-              and evaluation — assembled into a single, coherent AI stack tailored to your business.
+              Autonomous agents, orchestrated workflows, LLM integrations, observability, and
+              evaluation — assembled into a single, coherent AI stack tailored to your business.
             </p>
 
             <div className="mt-8 grid grid-cols-3 gap-2">
@@ -52,7 +63,14 @@ export default function Ecosystem() {
           >
             <div className="absolute inset-0 glow-orb opacity-60" />
             <div className="relative rounded-3xl overflow-hidden shadow-float glass-strong p-2">
-              <img src={eco} alt="AI ecosystem" loading="lazy" className="w-full rounded-2xl" width={1600} height={1000} />
+              <img
+                src={eco}
+                alt="AI ecosystem"
+                loading="lazy"
+                className="w-full rounded-2xl"
+                width={1600}
+                height={1000}
+              />
             </div>
             <motion.div
               animate={{ y: [0, -10, 0] }}

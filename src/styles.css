@@ -62,15 +62,17 @@
   --input: oklch(0.94 0.012 250);
   --ring: oklch(0.65 0.22 245);
 
-  --gradient-hero: radial-gradient(ellipse at 20% 10%, oklch(0.92 0.08 245 / 0.6), transparent 60%),
-                   radial-gradient(ellipse at 80% 30%, oklch(0.88 0.12 260 / 0.45), transparent 55%),
-                   linear-gradient(180deg, oklch(0.99 0.005 240), oklch(0.97 0.01 245));
+  --gradient-hero:
+    radial-gradient(ellipse at 20% 10%, oklch(0.92 0.08 245 / 0.6), transparent 60%),
+    radial-gradient(ellipse at 80% 30%, oklch(0.88 0.12 260 / 0.45), transparent 55%),
+    linear-gradient(180deg, oklch(0.99 0.005 240), oklch(0.97 0.01 245));
   --gradient-accent: linear-gradient(135deg, oklch(0.65 0.22 245), oklch(0.55 0.2 270));
   --gradient-glow: radial-gradient(circle, oklch(0.65 0.22 245 / 0.35), transparent 70%);
 
   --shadow-glow: 0 0 40px -8px oklch(0.65 0.22 245 / 0.45);
   --shadow-glow-strong: 0 0 80px -10px oklch(0.65 0.22 245 / 0.55);
-  --shadow-card: 0 8px 32px -8px oklch(0.22 0.08 260 / 0.12), 0 2px 8px -2px oklch(0.22 0.08 260 / 0.06);
+  --shadow-card:
+    0 8px 32px -8px oklch(0.22 0.08 260 / 0.12), 0 2px 8px -2px oklch(0.22 0.08 260 / 0.06);
   --shadow-float: 0 20px 60px -20px oklch(0.22 0.08 260 / 0.25);
 
   --glass-bg: oklch(1 0 0 / 0.55);
@@ -101,9 +103,10 @@
   --input: oklch(0.24 0.03 260);
   --ring: oklch(0.72 0.22 245);
 
-  --gradient-hero: radial-gradient(ellipse at 20% 10%, oklch(0.4 0.18 245 / 0.45), transparent 60%),
-                   radial-gradient(ellipse at 80% 30%, oklch(0.35 0.2 280 / 0.4), transparent 55%),
-                   linear-gradient(180deg, oklch(0.14 0.025 265), oklch(0.12 0.03 270));
+  --gradient-hero:
+    radial-gradient(ellipse at 20% 10%, oklch(0.4 0.18 245 / 0.45), transparent 60%),
+    radial-gradient(ellipse at 80% 30%, oklch(0.35 0.2 280 / 0.4), transparent 55%),
+    linear-gradient(180deg, oklch(0.14 0.025 265), oklch(0.12 0.03 270));
   --gradient-accent: linear-gradient(135deg, oklch(0.72 0.22 245), oklch(0.6 0.22 285));
   --gradient-glow: radial-gradient(circle, oklch(0.72 0.22 245 / 0.4), transparent 70%);
 
@@ -117,8 +120,12 @@
 }
 
 @layer base {
-  * { border-color: var(--color-border); }
-  html { scroll-behavior: smooth; }
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
@@ -127,7 +134,10 @@
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
   }
@@ -173,12 +183,24 @@
     background-clip: text;
     color: transparent;
   }
-  .bg-hero { background: var(--gradient-hero); }
-  .bg-accent-gradient { background: var(--gradient-accent); }
-  .shadow-glow { box-shadow: var(--shadow-glow); }
-  .shadow-glow-strong { box-shadow: var(--shadow-glow-strong); }
-  .shadow-card { box-shadow: var(--shadow-card); }
-  .shadow-float { box-shadow: var(--shadow-float); }
+  .bg-hero {
+    background: var(--gradient-hero);
+  }
+  .bg-accent-gradient {
+    background: var(--gradient-accent);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  .shadow-glow-strong {
+    box-shadow: var(--shadow-glow-strong);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-float {
+    box-shadow: var(--shadow-float);
+  }
 
   .grid-bg {
     background-image:
@@ -194,19 +216,39 @@
   }
 
   @keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-12px); }
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-12px);
+    }
   }
   @keyframes pulse-glow {
-    0%, 100% { opacity: 0.4; transform: scale(1); }
-    50% { opacity: 0.7; transform: scale(1.05); }
+    0%,
+    100% {
+      opacity: 0.4;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.7;
+      transform: scale(1.05);
+    }
   }
   @keyframes shimmer {
-    0% { background-position: -200% 0; }
-    100% { background-position: 200% 0; }
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
   }
-  .animate-float { animation: float 6s ease-in-out infinite; }
-  .animate-pulse-glow { animation: pulse-glow 4s ease-in-out infinite; }
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  .animate-pulse-glow {
+    animation: pulse-glow 4s ease-in-out infinite;
+  }
   .animate-shimmer {
     background: linear-gradient(90deg, transparent, oklch(0.65 0.22 245 / 0.3), transparent);
     background-size: 200% 100%;

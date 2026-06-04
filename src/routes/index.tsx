@@ -25,7 +25,10 @@ export const Route = createFileRoute("/")({
           "Ruthvik builds intelligent AI systems, autonomous agents, and GenAI ecosystems for startups, enterprises, and creators. Build your AI future.",
       },
       { property: "og:title", content: "Ruthvik — Building the Future with AI Systems" },
-      { property: "og:description", content: "AI Generalist · GenAI Strategist · Automation Architect. Build your AI system." },
+      {
+        property: "og:description",
+        content: "AI Generalist · GenAI Strategist · Automation Architect. Build your AI system.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

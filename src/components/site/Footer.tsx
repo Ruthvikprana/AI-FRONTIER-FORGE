@@ -20,8 +20,12 @@ export default function Footer() {
             <Linkedin className="h-4 w-4" />
             Follow
           </a>
-          <a href="#" className="hover:text-foreground transition-colors">Twitter</a>
-          <a href="#" className="hover:text-foreground transition-colors">GitHub</a>
+          <a href="#" className="hover:text-foreground transition-colors">
+            Twitter
+          </a>
+          <a href="#" className="hover:text-foreground transition-colors">
+            GitHub
+          </a>
           <span>© 2026</span>
         </div>
       </div>

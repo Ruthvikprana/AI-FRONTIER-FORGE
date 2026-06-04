@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Sparkles, Linkedin } from "lucide-react";
 
-
 const links = [
   { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
@@ -60,7 +59,7 @@ export default function Nav() {
         >
           <Linkedin className="h-4 w-4" />
         </a>
-        
+
         <a
           href="#contact"
           className="ml-1 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow-glow hover:shadow-glow-strong transition-all"

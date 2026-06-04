@@ -78,17 +78,37 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Ruthvik" },
-      { name: "description", content: "AI Frontier Forge builds futuristic, high-converting personal brand websites for AI experts." },
+      {
+        name: "description",
+        content:
+          "AI Frontier Forge builds futuristic, high-converting personal brand websites for AI experts.",
+      },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "Ruthvik" },
-      { property: "og:description", content: "AI Frontier Forge builds futuristic, high-converting personal brand websites for AI experts." },
+      {
+        property: "og:description",
+        content:
+          "AI Frontier Forge builds futuristic, high-converting personal brand websites for AI experts.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
       { name: "twitter:title", content: "Ruthvik" },
-      { name: "twitter:description", content: "AI Frontier Forge builds futuristic, high-converting personal brand websites for AI experts." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bc1b6314-0f89-49da-8880-1b8902fc9dc8/id-preview-8e991f48--3957ea65-adfa-4b5e-9bd9-409328306026.lovable.app-1780166781886.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bc1b6314-0f89-49da-8880-1b8902fc9dc8/id-preview-8e991f48--3957ea65-adfa-4b5e-9bd9-409328306026.lovable.app-1780166781886.png" },
+      {
+        name: "twitter:description",
+        content:
+          "AI Frontier Forge builds futuristic, high-converting personal brand websites for AI experts.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bc1b6314-0f89-49da-8880-1b8902fc9dc8/id-preview-8e991f48--3957ea65-adfa-4b5e-9bd9-409328306026.lovable.app-1780166781886.png",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bc1b6314-0f89-49da-8880-1b8902fc9dc8/id-preview-8e991f48--3957ea65-adfa-4b5e-9bd9-409328306026.lovable.app-1780166781886.png",
+      },
     ],
     links: [
       {

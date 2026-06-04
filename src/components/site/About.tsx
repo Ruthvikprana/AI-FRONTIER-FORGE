@@ -3,16 +3,40 @@ import { Compass, Rocket, Network, Sparkles } from "lucide-react";
 import portrait from "@/assets/ruthvik-portrait.jpg";
 
 const timeline = [
-  { year: "2021", title: "First AI Workflows", desc: "Started automating real-world business operations with early LLMs and no-code stacks." },
-  { year: "2023", title: "GenAI Strategist", desc: "Designed end-to-end GenAI ecosystems for startups and creators." },
-  { year: "2024", title: "AI Agents at Scale", desc: "Built autonomous agent systems running content, ops & sales pipelines." },
-  { year: "2026", title: "AI Operating Systems", desc: "Architecting full AI operating systems for the next generation of companies." },
+  {
+    year: "2021",
+    title: "First AI Workflows",
+    desc: "Started automating real-world business operations with early LLMs and no-code stacks.",
+  },
+  {
+    year: "2023",
+    title: "GenAI Strategist",
+    desc: "Designed end-to-end GenAI ecosystems for startups and creators.",
+  },
+  {
+    year: "2024",
+    title: "AI Agents at Scale",
+    desc: "Built autonomous agent systems running content, ops & sales pipelines.",
+  },
+  {
+    year: "2026",
+    title: "AI Operating Systems",
+    desc: "Architecting full AI operating systems for the next generation of companies.",
+  },
 ];
 
 const pillars = [
   { icon: Compass, title: "Future-focused", desc: "Building for 2030, not 2020." },
-  { icon: Network, title: "Systems thinker", desc: "Every workflow connected, observable, intelligent." },
-  { icon: Rocket, title: "Outcome obsessed", desc: "Ship measurable transformation, not just demos." },
+  {
+    icon: Network,
+    title: "Systems thinker",
+    desc: "Every workflow connected, observable, intelligent.",
+  },
+  {
+    icon: Rocket,
+    title: "Outcome obsessed",
+    desc: "Ship measurable transformation, not just demos.",
+  },
   { icon: Sparkles, title: "Craft first", desc: "Premium engineering meets premium design." },
 ];
 
@@ -35,8 +59,8 @@ export default function About() {
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
             I'm Ruthvik — an AI Generalist, automation architect, and GenAI strategist. I help
-            businesses translate intelligence into infrastructure: agents that work, dashboards
-            that decide, and workflows that compound.
+            businesses translate intelligence into infrastructure: agents that work, dashboards that
+            decide, and workflows that compound.
           </p>
         </motion.div>
 
@@ -52,7 +76,9 @@ export default function About() {
                 transition={{ duration: 0.5, delay: i * 0.08 }}
                 className="glass rounded-2xl p-6 flex gap-6 hover:shadow-glow transition-all"
               >
-                <div className="font-display text-3xl font-semibold text-glow w-20 shrink-0">{item.year}</div>
+                <div className="font-display text-3xl font-semibold text-glow w-20 shrink-0">
+                  {item.year}
+                </div>
                 <div>
                   <div className="font-semibold">{item.title}</div>
                   <p className="text-sm text-muted-foreground mt-1">{item.desc}</p>
@@ -82,7 +108,9 @@ export default function About() {
                 <div className="absolute bottom-4 left-4 right-4 glass rounded-xl px-4 py-3 flex items-center justify-between">
                   <div>
                     <div className="font-display font-semibold text-sm">Ruthvik</div>
-                    <div className="text-[11px] text-muted-foreground">AI Generalist · GenAI Strategist</div>
+                    <div className="text-[11px] text-muted-foreground">
+                      AI Generalist · GenAI Strategist
+                    </div>
                   </div>
                   <span className="relative flex h-2 w-2">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
@@ -93,7 +121,9 @@ export default function About() {
             </motion.div>
 
             <div className="glass-strong rounded-3xl p-8 shadow-card">
-              <div className="text-xs uppercase tracking-[0.2em] text-accent font-medium">Mission</div>
+              <div className="text-xs uppercase tracking-[0.2em] text-accent font-medium">
+                Mission
+              </div>
               <p className="mt-4 text-2xl font-display tracking-tight leading-snug">
                 Give every business the unfair advantage of a fully orchestrated AI ecosystem.
               </p>

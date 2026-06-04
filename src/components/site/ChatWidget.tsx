@@ -82,7 +82,10 @@ export default function ChatWidget() {
     } catch (e: unknown) {
       const msg = e instanceof Error ? e.message : "Something went wrong";
       toast.error(msg);
-      setMessages((m) => [...m, { role: "assistant", content: "Sorry — I hit a snag. Try again?" }]);
+      setMessages((m) => [
+        ...m,
+        { role: "assistant", content: "Sorry — I hit a snag. Try again?" },
+      ]);
     } finally {
       setSending(false);
     }
@@ -118,11 +121,21 @@ export default function ChatWidget() {
       >
         <AnimatePresence mode="wait" initial={false}>
           {open ? (
-            <motion.div key="x" initial={{ rotate: -90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ opacity: 0 }}>
+            <motion.div
+              key="x"
+              initial={{ rotate: -90, opacity: 0 }}
+              animate={{ rotate: 0, opacity: 1 }}
+              exit={{ opacity: 0 }}
+            >
               <X className="h-6 w-6 text-white" />
             </motion.div>
           ) : (
-            <motion.div key="bot" initial={{ rotate: 90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ opacity: 0 }}>
+            <motion.div
+              key="bot"
+              initial={{ rotate: 90, opacity: 0 }}
+              animate={{ rotate: 0, opacity: 1 }}
+              exit={{ opacity: 0 }}
+            >
               <Bot className="h-6 w-6 text-white" />
             </motion.div>
           )}
@@ -185,8 +198,14 @@ export default function ChatWidget() {
                 <div className="flex justify-start">
                   <div className="bg-white/70 border border-border/60 rounded-2xl rounded-bl-md px-4 py-3 flex gap-1.5">
                     <span className="h-1.5 w-1.5 rounded-full bg-accent animate-bounce" />
-                    <span className="h-1.5 w-1.5 rounded-full bg-accent animate-bounce" style={{ animationDelay: "150ms" }} />
-                    <span className="h-1.5 w-1.5 rounded-full bg-accent animate-bounce" style={{ animationDelay: "300ms" }} />
+                    <span
+                      className="h-1.5 w-1.5 rounded-full bg-accent animate-bounce"
+                      style={{ animationDelay: "150ms" }}
+                    />
+                    <span
+                      className="h-1.5 w-1.5 rounded-full bg-accent animate-bounce"
+                      style={{ animationDelay: "300ms" }}
+                    />
                   </div>
                 </div>
               )}
@@ -197,7 +216,9 @@ export default function ChatWidget() {
                   animate={{ opacity: 1, y: 0 }}
                   className="rounded-2xl p-4 bg-accent-gradient text-white shadow-glow"
                 >
-                  <div className="text-xs uppercase tracking-[0.18em] opacity-80">Brief captured</div>
+                  <div className="text-xs uppercase tracking-[0.18em] opacity-80">
+                    Brief captured
+                  </div>
                   <div className="font-display font-semibold mt-1 text-sm">
                     {lead.name} · {lead.projectType || "AI project"}
                   </div>
@@ -241,7 +262,11 @@ export default function ChatWidget() {
                 className="h-10 w-10 shrink-0 inline-flex items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-glow disabled:opacity-50 disabled:cursor-not-allowed hover:shadow-glow-strong transition-all"
                 aria-label="Send"
               >
-                {sending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
+                {sending ? (
+                  <Loader2 className="h-4 w-4 animate-spin" />
+                ) : (
+                  <Send className="h-4 w-4" />
+                )}
               </button>
             </form>
           </motion.div>

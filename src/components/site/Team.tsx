@@ -51,8 +51,8 @@ export default function Team() {
             The minds behind the systems.
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            A compact squad of engineers, strategists, and builders shipping AI infrastructure
-            that actually moves the needle.
+            A compact squad of engineers, strategists, and builders shipping AI infrastructure that
+            actually moves the needle.
           </p>
         </motion.div>
 
@@ -66,7 +66,9 @@ export default function Team() {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="group relative glass-strong rounded-3xl p-6 shadow-card hover:shadow-float transition-all"
             >
-              <div className={`relative mx-auto h-24 w-24 rounded-2xl bg-gradient-to-br ${m.accent} p-[2px] shadow-glow`}>
+              <div
+                className={`relative mx-auto h-24 w-24 rounded-2xl bg-gradient-to-br ${m.accent} p-[2px] shadow-glow`}
+              >
                 <div className="flex h-full w-full items-center justify-center rounded-2xl bg-card font-display text-2xl font-semibold text-gradient">
                   {m.initials}
                 </div>
@@ -77,13 +79,25 @@ export default function Team() {
                 <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{m.bio}</p>
               </div>
               <div className="mt-5 flex items-center justify-center gap-2 opacity-70 group-hover:opacity-100 transition-opacity">
-                <a href="#" aria-label={`${m.name} on LinkedIn`} className="h-8 w-8 inline-flex items-center justify-center rounded-full glass hover:shadow-glow transition-all">
+                <a
+                  href="#"
+                  aria-label={`${m.name} on LinkedIn`}
+                  className="h-8 w-8 inline-flex items-center justify-center rounded-full glass hover:shadow-glow transition-all"
+                >
                   <Linkedin className="h-3.5 w-3.5" />
                 </a>
-                <a href="#" aria-label={`${m.name} on Twitter`} className="h-8 w-8 inline-flex items-center justify-center rounded-full glass hover:shadow-glow transition-all">
+                <a
+                  href="#"
+                  aria-label={`${m.name} on Twitter`}
+                  className="h-8 w-8 inline-flex items-center justify-center rounded-full glass hover:shadow-glow transition-all"
+                >
                   <Twitter className="h-3.5 w-3.5" />
                 </a>
-                <a href="#" aria-label={`${m.name} on GitHub`} className="h-8 w-8 inline-flex items-center justify-center rounded-full glass hover:shadow-glow transition-all">
+                <a
+                  href="#"
+                  aria-label={`${m.name} on GitHub`}
+                  className="h-8 w-8 inline-flex items-center justify-center rounded-full glass hover:shadow-glow transition-all"
+                >
                   <Github className="h-3.5 w-3.5" />
                 </a>
               </div>

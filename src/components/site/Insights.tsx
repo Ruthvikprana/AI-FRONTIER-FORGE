@@ -2,10 +2,25 @@ import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
 const posts = [
-  { tag: "AI Agents", title: "The shift from copilots to autonomous agents", date: "May 2026", read: "6 min" },
+  {
+    tag: "AI Agents",
+    title: "The shift from copilots to autonomous agents",
+    date: "May 2026",
+    read: "6 min",
+  },
   { tag: "GenAI", title: "Designing AI ecosystems that compound", date: "Apr 2026", read: "8 min" },
-  { tag: "Future Skills", title: "What every operator must learn before 2027", date: "Mar 2026", read: "5 min" },
-  { tag: "Workflows", title: "Why orchestration is the new programming", date: "Feb 2026", read: "7 min" },
+  {
+    tag: "Future Skills",
+    title: "What every operator must learn before 2027",
+    date: "Mar 2026",
+    read: "5 min",
+  },
+  {
+    tag: "Workflows",
+    title: "Why orchestration is the new programming",
+    date: "Feb 2026",
+    read: "7 min",
+  },
 ];
 
 export default function Insights() {
@@ -14,7 +29,9 @@ export default function Insights() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="flex items-end justify-between flex-wrap gap-6">
           <div className="max-w-2xl">
-            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">Insights</div>
+            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">
+              Insights
+            </div>
             <h2 className="mt-4 text-4xl md:text-6xl font-semibold tracking-tighter text-gradient">
               Notes from the AI frontier.
             </h2>
@@ -44,7 +61,9 @@ export default function Insights() {
                   {p.title}
                 </h3>
                 <div className="mt-4 flex items-center gap-3 text-xs text-muted-foreground">
-                  <span>{p.date}</span><span>·</span><span>{p.read} read</span>
+                  <span>{p.date}</span>
+                  <span>·</span>
+                  <span>{p.read} read</span>
                 </div>
               </div>
             </motion.a>

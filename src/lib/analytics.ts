@@ -13,17 +13,25 @@ type EventName =
  */
 export function trackEvent(
   event: EventName,
-  params?: Record<string, string | number | boolean | undefined>
+  params?: Record<string, string | number | boolean | undefined>,
 ) {
   const payload = { event, ...params };
 
   // Google Analytics 4
-  if (typeof window !== "undefined" && "gtag" in window && typeof (window as any).gtag === "function") {
+  if (
+    typeof window !== "undefined" &&
+    "gtag" in window &&
+    typeof (window as any).gtag === "function"
+  ) {
     (window as any).gtag("event", event, params);
   }
 
   // Google Tag Manager
-  if (typeof window !== "undefined" && "dataLayer" in window && Array.isArray((window as any).dataLayer)) {
+  if (
+    typeof window !== "undefined" &&
+    "dataLayer" in window &&
+    Array.isArray((window as any).dataLayer)
+  ) {
     (window as any).dataLayer.push(payload);
   }
 

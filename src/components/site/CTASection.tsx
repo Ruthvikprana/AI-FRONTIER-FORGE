@@ -22,8 +22,8 @@ export default function CTASection() {
               Ready to build your <span className="text-glow">AI future?</span>
             </h2>
             <p className="mt-6 text-lg text-primary-foreground/70 max-w-xl">
-              Tell me about your business. I'll show you the AI systems that will reshape it
-              over the next 12 months.
+              Tell me about your business. I'll show you the AI systems that will reshape it over
+              the next 12 months.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
               <a

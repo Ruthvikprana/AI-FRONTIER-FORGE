@@ -1,23 +1,82 @@
 import { motion } from "framer-motion";
 import {
-  Bot, Workflow, Brain, Cog, BarChart3, Globe, GraduationCap,
-  MessageSquareCode, Layers, Wand2, Boxes, LineChart, Cpu,
+  Bot,
+  Workflow,
+  Brain,
+  Cog,
+  BarChart3,
+  Globe,
+  GraduationCap,
+  MessageSquareCode,
+  Layers,
+  Wand2,
+  Boxes,
+  LineChart,
+  Cpu,
 } from "lucide-react";
 
 const services = [
-  { icon: Workflow, title: "AI Automation Systems", desc: "End-to-end automation pipelines that replace repetitive ops." },
-  { icon: Brain, title: "AI Consulting", desc: "Strategy sessions to identify high-leverage AI opportunities." },
-  { icon: Wand2, title: "GenAI Workflows", desc: "Custom generative pipelines for content, research, and ops." },
-  { icon: Bot, title: "AI Agents", desc: "Autonomous agents that act, decide, and complete tasks." },
-  { icon: Cog, title: "Business Process Automation", desc: "Re-engineer workflows with intelligent orchestration." },
+  {
+    icon: Workflow,
+    title: "AI Automation Systems",
+    desc: "End-to-end automation pipelines that replace repetitive ops.",
+  },
+  {
+    icon: Brain,
+    title: "AI Consulting",
+    desc: "Strategy sessions to identify high-leverage AI opportunities.",
+  },
+  {
+    icon: Wand2,
+    title: "GenAI Workflows",
+    desc: "Custom generative pipelines for content, research, and ops.",
+  },
+  {
+    icon: Bot,
+    title: "AI Agents",
+    desc: "Autonomous agents that act, decide, and complete tasks.",
+  },
+  {
+    icon: Cog,
+    title: "Business Process Automation",
+    desc: "Re-engineer workflows with intelligent orchestration.",
+  },
   { icon: Layers, title: "AI Strategy", desc: "Roadmaps that align AI with business outcomes." },
-  { icon: MessageSquareCode, title: "AI Content Systems", desc: "Scale brand storytelling with intelligent content engines." },
-  { icon: Boxes, title: "AI Tool Integration", desc: "Connect your stack with LLMs, vector DBs, and APIs." },
-  { icon: Cpu, title: "Prompt Engineering", desc: "Production-grade prompts and evaluation systems." },
-  { icon: GraduationCap, title: "Training & Workshops", desc: "Upskill your team on the modern AI stack." },
-  { icon: BarChart3, title: "AI Dashboards", desc: "Real-time intelligence panels for decision making." },
-  { icon: Globe, title: "AI-Powered Websites", desc: "Conversion-focused sites with embedded intelligence." },
-  { icon: LineChart, title: "Operations Optimization", desc: "Continuous improvement through AI observability." },
+  {
+    icon: MessageSquareCode,
+    title: "AI Content Systems",
+    desc: "Scale brand storytelling with intelligent content engines.",
+  },
+  {
+    icon: Boxes,
+    title: "AI Tool Integration",
+    desc: "Connect your stack with LLMs, vector DBs, and APIs.",
+  },
+  {
+    icon: Cpu,
+    title: "Prompt Engineering",
+    desc: "Production-grade prompts and evaluation systems.",
+  },
+  {
+    icon: GraduationCap,
+    title: "Training & Workshops",
+    desc: "Upskill your team on the modern AI stack.",
+  },
+  {
+    icon: BarChart3,
+    title: "AI Dashboards",
+    desc: "Real-time intelligence panels for decision making.",
+  },
+  {
+    icon: Globe,
+    title: "AI-Powered Websites",
+    desc: "Conversion-focused sites with embedded intelligence.",
+  },
+  {
+    icon: LineChart,
+    title: "Operations Optimization",
+    desc: "Continuous improvement through AI observability.",
+  },
 ];
 
 export default function Services() {
@@ -25,13 +84,15 @@ export default function Services() {
     <section id="services" className="relative py-32">
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-3xl">
-          <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">Services</div>
+          <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">
+            Services
+          </div>
           <h2 className="mt-4 text-4xl md:text-6xl font-semibold tracking-tighter text-gradient">
             A full-stack AI partner.
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            From discovery to deployment, I architect, build, and scale intelligent systems
-            that compound value over time.
+            From discovery to deployment, I architect, build, and scale intelligent systems that
+            compound value over time.
           </p>
         </div>
 

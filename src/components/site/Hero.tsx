@@ -8,7 +8,10 @@ export default function Hero() {
     <section id="top" className="relative min-h-screen overflow-hidden bg-hero pt-32 pb-24">
       <div className="absolute inset-0 grid-bg" />
       <div className="absolute -top-20 -left-20 h-[500px] w-[500px] glow-orb animate-pulse-glow" />
-      <div className="absolute top-40 right-0 h-[400px] w-[400px] glow-orb animate-pulse-glow" style={{ animationDelay: "2s" }} />
+      <div
+        className="absolute top-40 right-0 h-[400px] w-[400px] glow-orb animate-pulse-glow"
+        style={{ animationDelay: "2s" }}
+      />
 
       <div className="relative mx-auto max-w-7xl px-6">
         <motion.div
@@ -43,8 +46,8 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.25 }}
           className="mx-auto mt-8 max-w-2xl text-center text-lg text-muted-foreground"
         >
-          AI Generalist · GenAI Ecosystem Builder · Automation Strategist · AI Systems Architect.
-          I design intelligent systems that transform how businesses operate.
+          AI Generalist · GenAI Ecosystem Builder · Automation Strategist · AI Systems Architect. I
+          design intelligent systems that transform how businesses operate.
         </motion.p>
 
         <motion.div
@@ -77,7 +80,13 @@ export default function Hero() {
           className="relative mt-20 mx-auto max-w-5xl"
         >
           <div className="relative rounded-3xl overflow-hidden shadow-float">
-            <img src={hero} alt="AI dashboard" className="w-full h-auto" width={1600} height={1200} />
+            <img
+              src={hero}
+              alt="AI dashboard"
+              className="w-full h-auto"
+              width={1600}
+              height={1200}
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
           </div>
 
@@ -137,10 +146,14 @@ export default function Hero() {
             Trusted by founders, operators & teams across
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-12 gap-y-4 text-muted-foreground/70 font-display font-medium">
-            <span>Startups</span><span>·</span>
-            <span>Enterprises</span><span>·</span>
-            <span>Agencies</span><span>·</span>
-            <span>Creators</span><span>·</span>
+            <span>Startups</span>
+            <span>·</span>
+            <span>Enterprises</span>
+            <span>·</span>
+            <span>Agencies</span>
+            <span>·</span>
+            <span>Creators</span>
+            <span>·</span>
             <span>SMBs</span>
           </div>
         </div>

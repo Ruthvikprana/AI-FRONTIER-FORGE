@@ -38,7 +38,9 @@ export default function Portfolio() {
       <div className="relative mx-auto max-w-7xl px-6">
         <div className="flex items-end justify-between flex-wrap gap-6">
           <div className="max-w-2xl">
-            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">Portfolio</div>
+            <div className="text-xs uppercase tracking-[0.25em] text-accent font-medium">
+              Portfolio
+            </div>
             <h2 className="mt-4 text-4xl md:text-6xl font-semibold tracking-tighter text-gradient">
               Systems shipped. Outcomes proven.
             </h2>
@@ -70,7 +72,9 @@ export default function Portfolio() {
                 <div className="inline-flex w-fit items-center rounded-full bg-white/15 backdrop-blur px-3 py-1 text-[10px] uppercase tracking-[0.18em] font-medium">
                   {p.tag}
                 </div>
-                <h3 className="mt-3 font-display text-2xl font-semibold leading-tight">{p.title}</h3>
+                <h3 className="mt-3 font-display text-2xl font-semibold leading-tight">
+                  {p.title}
+                </h3>
                 <p className="mt-2 text-sm text-white/80 line-clamp-2">{p.desc}</p>
                 <div className="mt-4 flex items-center gap-3">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-accent-gradient px-3 py-1 text-xs font-semibold shadow-glow">

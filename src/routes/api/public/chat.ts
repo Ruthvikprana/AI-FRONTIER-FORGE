@@ -59,23 +59,29 @@ export const Route = createFileRoute("/api/public/chat")({
           },
           body: JSON.stringify({
             model: "google/gemini-2.5-flash",
-            messages: [
-              { role: "system", content: SYSTEM_PROMPT },
-              ...parsed.data.messages,
-            ],
+            messages: [{ role: "system", content: SYSTEM_PROMPT }, ...parsed.data.messages],
             temperature: 0.6,
           }),
         });
 
         if (res.status === 429) {
-          return Response.json({ error: "Too many requests. Try again in a moment." }, { status: 429 });
+          return Response.json(
+            { error: "Too many requests. Try again in a moment." },
+            { status: 429 },
+          );
         }
         if (res.status === 402) {
-          return Response.json({ error: "AI credits exhausted. Please contact support." }, { status: 402 });
+          return Response.json(
+            { error: "AI credits exhausted. Please contact support." },
+            { status: 402 },
+          );
         }
         if (!res.ok) {
           const text = await res.text();
-          return Response.json({ error: `AI gateway error: ${res.status} ${text.slice(0, 200)}` }, { status: 502 });
+          return Response.json(
+            { error: `AI gateway error: ${res.status} ${text.slice(0, 200)}` },
+            { status: 502 },
+          );
         }
 
         const data = await res.json();
